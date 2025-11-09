@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acme Studio — Professional Web Presence</title>
+  <meta name="description" content="Professional, responsive single-page website template — modern layout, services, portfolio and contact form.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#6ad920; /* teal */
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
+      background:linear-gradient(180deg,#071026 0%, #0b1220 100%);
+      color: #e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:32px;
+    }
+
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:800;color:#04202a}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:linear-gradient(90deg,var(--accent),#60a5fa);padding:10px 14px;border-radius:10px;color:#04202a;font-weight:700;text-decoration:none}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;margin-top:34px}
+    .hero h1{font-size:36px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 20px}
+    .actions{display:flex;gap:12px}
+    .btn{padding:12px 16px;border-radius:12px;font-weight:700;border:0;cursor:pointer}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#60a5fa);color:#04202a}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    /* Card */
+    .card{background:var(--card);padding:20px;border-radius:16px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .stat-grid{display:flex;gap:12px}
+    .stat{flex:1;text-align:center}
+    .stat h3{margin:6px 0 0}
+
+    /* Services */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+    .service{padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);min-height:120px}
+    .service h4{margin:0 0 8px}
+    .service p{color:var(--muted);margin:0}
+
+    /* Portfolio */
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+    .thumb{height:140px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700}
+
+    /* Contact */
+    form{display:grid;gap:10px}
+    input,textarea{background:var(--glass);border:1px solid rgba(255,255,255,0.04);padding:12px;border-radius:10px;color:inherit}
+    textarea{min-height:120px}
+
+    footer{margin-top:36px;color:var(--muted);font-size:14px;text-align:center}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .grid,.portfolio{grid-template-columns:repeat(2,1fr)}
+      nav{display:none}
+    }
+    @media (max-width:560px){
+      .grid,.portfolio{grid-template-columns:1fr}
+      body{padding:18px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AS</div>
+        <div>
+          <div style="font-weight:800">Acme Studio</div>
+          <div style="font-size:12px;color:var(--muted)">Design • Development • Growth</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#contact">Get a Quote</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Professional websites that convert visitors into customers</h1>
+          <p>We build accessible, fast, and beautiful websites for small businesses and SaaS companies — optimized for performance and lead generation.</p>
+          <div class="actions">
+            <button class="btn btn-primary">Start a Project</button>
+            <button class="btn btn-ghost">View Portfolio</button>
+          </div>
+
+          <div style="margin-top:20px;display:flex;gap:12px;align-items:center">
+            <div class="card" style="flex:1">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <div>
+                  <div style="font-size:12px;color:var(--muted)">Monthly visitors</div>
+                  <div style="font-weight:800;font-size:20px">34,200+</div>
+                </div>
+                <div style="text-align:right">
+                  <div style="font-size:12px;color:var(--muted)">Avg. conversion</div>
+                  <div style="font-weight:800;font-size:20px">3.8%</div>
+                </div>
+              </div>
+            </div>
+            <div class="card" style="width:220px;display:flex;flex-direction:column;justify-content:center;align-items:center">
+              <div style="font-size:12px;color:var(--muted)">Established</div>
+              <div style="font-weight:800;font-size:18px">Since 2018</div>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3 style="margin-top:0">Quick Proposal</h3>
+            <p style="color:var(--muted);margin-bottom:12px">Tell us your goal and we’ll suggest the fastest path to get it live — landing page, lead-gen funnel, or full CMS.</p>
+            <ul style="padding-left:18px;margin:0;color:var(--muted)">
+              <li>1–2 week landing pages</li>
+              <li>SEO-friendly content architecture</li>
+              <li>Performance audit &amp; optimization</li>
+            </ul>
+            <div style="margin-top:12px;text-align:right"><a class="btn btn-primary" href="#contact">Request Proposal</a></div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="services">
+        <h2 style="margin-top:28px">Services</h2>
+        <div class="grid">
+          <div class="service card">
+            <h4>Custom Websites</h4>
+            <p>Fast, accessible, and responsive websites built with modern standards. CMS or static — your choice.</p>
+          </div>
+          <div class="service card">
+            <h4>Conversion Optimization</h4>
+            <p>Landing page tests, forms, and analytics to lift conversion rate and reduce acquisition cost.</p>
+          </div>
+          <div class="service card">
+            <h4>Brand & UI Design</h4>
+            <p>Clear visual language and reusable components to keep your product consistent and fast to iterate.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio">
+        <h2 style="margin-top:28px">Portfolio</h2>
+        <div class="portfolio">
+          <div class="thumb">Project A</div>
+          <div class="thumb">Project B</div>
+          <div class="thumb">Project C</div>
+          <div class="thumb">Project D</div>
+          <div class="thumb">Project E</div>
+          <div class="thumb">Project F</div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:28px">
+        <h2>Contact</h2>
+        <div class="card" style="display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:12px">
+          <div>
+            <form id="contactForm">
+              <input type="text" id="name" placeholder="Full name" required>
+              <input type="email" id="email" placeholder="Email address" required>
+              <input type="text" id="company" placeholder="Company (optional)">
+              <textarea id="message" placeholder="Tell us about your project" required></textarea>
+              <div style="display:flex;gap:10px;align-items:center">
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <div style="color:var(--muted);font-size:13px">Or email hello@acmestudio.example</div>
+              </div>
+            </form>
+          </div>
+          <aside style="padding:12px;align-self:center">
+            <h4 style="margin-top:0">Need a faster quote?</h4>
+            <p style="color:var(--muted)">Tell us budget range and timeline — we'll reply with a tailored plan and fixed price.</p>
+            <ul style="padding-left:18px;color:var(--muted);margin:12px 0 0">
+              <li>Typical delivery: 1–6 weeks</li>
+              <li>Post-launch support available</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container" style="padding:0">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div>© <strong>Acme Studio</strong> — Built with care</div>
+          <div style="color:var(--muted)">Designed for clarity • Privacy-first</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Simple contact form handler (demo only)
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name || !email || !message){
+        alert('Please complete the required fields.');
+        return;
+      }
+      // In a real site, send data to your server here (fetch/ajax)
+      alert('Thanks — your message was received. We will reply within 1 business day.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
